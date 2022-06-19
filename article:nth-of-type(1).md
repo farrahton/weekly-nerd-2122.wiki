@@ -14,5 +14,6 @@ This was one of the ones I thought was most entertaining. The way he was so exci
 **Keyframes**
 During the minor I have heard to make a breakdown sketch before coding yet planning a keyframe animation was not something I would have thought about. Amit sheen talked about making a graph to plot the animation. So, this is something I will keep in mind and do the next time I want to use keyframes. Another interesting thing he mentioned was about the difference between transition and @keyframes animation. Transitions are more performance friendly than animations, so he taught me useful things that I didn’t really dwell upon. 
  
+
 All in all, it was day that brought me a lot of knowledge, which really upped the quality of my experience during this minor to another level.
  
