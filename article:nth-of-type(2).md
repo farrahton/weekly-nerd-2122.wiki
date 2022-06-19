@@ -93,7 +93,9 @@ Even your commits can have a specific style. If you’re very visual and love em
  
 I wrote this article because the more I coded the more I noticed I was inconsistent in these things. Lots of times I just went with the way the google answer on my question was put together, because I thought it was about making the code work. During this search for a bunch of things that are up to you I realised that’s definitely not the case. There are a few more things that are up to the coder, like white space, indentation and which use of the apostrophes, but the ones I mentioned are less obvious to noobs like me.  
  
- 
+<details>
+<summary>Sources </summary> 
 https://www.freecodecamp.org/news/javascript-modules-explained-with-examples/#:~:text=A%20module%20in%20JavaScript%20is,object%20accessible%20to%20other%20modules. 
  
 https://sparkbox.com/foundry/bem_by_example#:~:text=BEM%20(which%20stands%20for%20Block,read%2C%20understand%2C%20and%20scale 
+</details>
