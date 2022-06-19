@@ -10,6 +10,7 @@ A lot of the stylistic choices you make are just that: stylistic. They almost ne
  
 
 
+
 **A sensitive case**
 This includes classes, variables and functions. There are a bunch of ways to name these things, which can be a hot topic of discussion. To name a few that exist: snake_case, SNAKE_CASE (All Caps), camelCase, PascalCase and kebab-case. People (should) have a strong preference for one of these types and sometimes can’t get a grasp of understanding why someone wouldn’t agree with them. I myself thought of a new one: xHabboxCase. You put an x between the words and choose just if you would like it to be with or without cases. But back to the point. It’s kind of necessary to pick just one of the case types. 
 
