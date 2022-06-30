@@ -1,4 +1,4 @@
-# Article nth of type(3) CSS To The Rescue   CSS solutions for JavaScript problems
+# CSS To The Rescue - CSS solutions for JavaScript problems
 
 **Why use CSS instead of JavaScript**
 
